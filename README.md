@@ -1,0 +1,2 @@
+# 1kod
+ilk yazılım
